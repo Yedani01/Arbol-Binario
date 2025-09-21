@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Árbol de Expresiones</title>
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="public/css/bootstrap.css">
+
+  <!-- CSS personalizado -->
+  <link rel="stylesheet" href="public/css/main.css">
+</head>
+
+<body>
+  <div class="container mt-4">
+    <div class="row text-center mb-4">
+      <h1>Árbol de Expresiones</h1>
+      <hr class="decorativo">
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card p-3">
+          <label for="expresion" class="form-label">Ingrese una expresión matemática</label>
+          <input type="text" class="form-control mb-3" id="expresion" placeholder="Ej: A-B*(2+9)">
+          <button id="btn_generar" class="btn w-100">Generar árbol</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col">
+        <div class="card">
+          <div class="card-header">Estructura del árbol</div>
+          <div class="card-body">
+            <div id="contenido_arbol"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col">
+        <div class="card">
+          <div class="card-header">Recorridos</div>
+          <div class="card-body">
+            <p id="preorden">Preorden: </p>
+            <p id="inorden">Inorden: </p>
+            <p id="postorden">Postorden: </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="public/js/main.js"></script>
+  <script src="public/js/popper.js"></script>
+  <script src="public/js/bootstrap.js"></script>
+  <script src="public/js/leader-line.js"></script>
+  <script src="public/js/sweelalert.js"></script>
+</body>
+</html>

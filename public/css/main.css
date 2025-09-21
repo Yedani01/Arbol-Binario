@@ -1,0 +1,66 @@
+body {
+  background: linear-gradient(to right, #e0f7fa, #ffffff);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  font-weight: bold;
+  color: #007bff;
+  text-shadow: 1px 1px 2px #ccc;
+}
+
+.card {
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: none;
+  margin-bottom: 20px;
+}
+
+.card-header {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+  font-size: 1.1rem;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+#btn_generar {
+  background-color: #007bff;
+  border: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#btn_generar:hover {
+  background-color: #0056b3;
+}
+
+#contenido_arbol {
+  min-height: 300px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  overflow: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: monospace;
+}
+
+p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+label {
+  font-weight: 600;
+}
+
+/* Línea decorativa debajo del título */
+hr.decorativo {
+  border-top: 3px solid #007bff;
+  width: 50px;
+  margin: 10px auto;
+}
